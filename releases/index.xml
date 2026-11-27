@@ -1,4 +1,5 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Releases on HedgeDoc - Ideas grow better together</title><link>https://hedgedoc.org/releases/</link><description>Recent content in Releases on HedgeDoc - Ideas grow better together</description><generator>Hugo</generator><language>en-us</language><copyright>By the HedgeDoc developers. Made with ![love](/images/heart.svg)️ and [Hugo](https://gohugo.io/).</copyright><lastBuildDate>Wed, 04 Nov 2026 23:28:44 +0000</lastBuildDate><atom:link href="https://hedgedoc.org/releases/index.xml" rel="self" type="application/rss+xml"/><item><title>[WITHDRAWN] HedgeDoc 1.12.2</title><link>https://hedgedoc.org/releases/1.12.2/</link><pubDate>Wed, 04 Nov 2026 23:28:44 +0000</pubDate><guid>https://hedgedoc.org/releases/1.12.2/</guid><description>&lt;blockquote&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Releases on HedgeDoc - Ideas grow better together</title><link>https://hedgedoc.org/releases/</link><description>Recent content in Releases on HedgeDoc - Ideas grow better together</description><generator>Hugo</generator><language>en-us</language><copyright>By the HedgeDoc developers. Made with ![love](/images/heart.svg)️ and [Hugo](https://gohugo.io/).</copyright><lastBuildDate>Fri, 27 Nov 2026 21:08:08 +0000</lastBuildDate><atom:link href="https://hedgedoc.org/releases/index.xml" rel="self" type="application/rss+xml"/><item><title>HedgeDoc 1.12.3</title><link>https://hedgedoc.org/releases/1.12.3/</link><pubDate>Fri, 27 Nov 2026 21:08:08 +0000</pubDate><guid>https://hedgedoc.org/releases/1.12.3/</guid><description>&lt;p&gt;This release should fix the bugs in the withdrawn releases 1.12.1 and 1.12.2 by repairing the database.
+Therefore, please inspect the release notes for 1.12.1 and 1.12.2 as well.&lt;/p&gt;</description></item><item><title>[WITHDRAWN] HedgeDoc 1.12.2</title><link>https://hedgedoc.org/releases/1.12.2/</link><pubDate>Wed, 04 Nov 2026 23:28:44 +0000</pubDate><guid>https://hedgedoc.org/releases/1.12.2/</guid><description>&lt;blockquote&gt;
 &lt;p&gt;[!CAUTION]
 DO NOT UPDATE TO THIS RELEASE, IT MIGHT BREAK YOUR INSTANCE&lt;/p&gt;
 &lt;/blockquote&gt;
@@ -237,20 +238,4 @@ This allows easier configuration in containerized environments, such as Kubernet
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="https://github.com/hedgedoc/hedgedoc/security/advisories/GHSA-gjg7-4j2h-94fq"&gt;CVE-2021-29503: Improper Neutralization of Script-Related HTML Tags in Notes&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;Fix a potential XSS-vector in the handling of usernames and profile pictures&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>HedgeDoc 1.8.1</title><link>https://hedgedoc.org/releases/1.8.1/</link><pubDate>Thu, 06 May 2021 20:37:47 +0000</pubDate><guid>https://hedgedoc.org/releases/1.8.1/</guid><description>&lt;h2 id="enhancements"&gt;Enhancements&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Speed up &lt;code&gt;yarn install&lt;/code&gt; in production mode (as performed by &lt;code&gt;bin/setup&lt;/code&gt;) by marking frontend-only dependencies as dev-dependencies.
-This also reduces the size of the docker container&lt;/li&gt;
-&lt;li&gt;Speed up the frontend-build by using &lt;code&gt;esbuild&lt;/code&gt; instead of &lt;code&gt;terser&lt;/code&gt; to minify JavaScript&lt;/li&gt;
-&lt;li&gt;Improve behavior of the &amp;lsquo;Quote&amp;rsquo;, &amp;lsquo;List&amp;rsquo;, &amp;lsquo;Unordered List&amp;rsquo; and &amp;lsquo;Check List&amp;rsquo; buttons in the editor to automatically
-apply to the complete first and last line of the selection&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id="bugfixes"&gt;Bugfixes&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;Correct the 1.8.0 release notes to state that CVE-2021-29475 has been fixed since HedgeDoc 1.5.0.&lt;/li&gt;
-&lt;li&gt;Fix crash on startup when &lt;code&gt;useSSL&lt;/code&gt; or &lt;code&gt;csp.upgradeInsecureRequests&lt;/code&gt; is enabled (thanks to &lt;a href="https://github.com/mdegat01"&gt;@mdegat01&lt;/a&gt; for reporting)&lt;/li&gt;
-&lt;li&gt;Automatically enable &lt;code&gt;protocolUseSSL&lt;/code&gt; when &lt;code&gt;useSSL&lt;/code&gt; is also enabled&lt;/li&gt;
-&lt;li&gt;Fix the &amp;lsquo;Quote&amp;rsquo;, &amp;lsquo;List&amp;rsquo;, &amp;lsquo;Unordered List&amp;rsquo; and &amp;lsquo;Check List&amp;rsquo; buttons in the editor to not duplicate content
-when only parts of a line are selected (thanks to &lt;a href="https://github.com/AnomalRoil"&gt;@AnomalRoil&lt;/a&gt; for reporting)&lt;/li&gt;
-&lt;li&gt;Fix click handler for numbered task lists (thanks to &lt;a href="https://github.com/xoriade"&gt;@xoriade&lt;/a&gt; for reporting)&lt;/li&gt;
 &lt;/ul&gt;</description></item></channel></rss>
