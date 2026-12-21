@@ -22,26 +22,13 @@ jobs:
           hugo-version: 'latest'
           extended: true
 
-      - name: Use Node.js 18
+      - name: Use Node.js 24
         uses: actions/setup-node@v6
         with:
           node-version: 24
 
-      - name: Get yarn cache directory path
-        id: yarn-cache-dir-path
-        run: echo "::set-output name=dir::$(yarn cache dir)"
-
-      - name: Cache node_modules
-        uses: actions/cache@v6
-        id: yarn-cache
-        with:
-          path: ${{ steps.yarn-cache-dir-path.outputs.dir }}
-          key: ${{ runner.os }}-yarn-${{ hashFiles('**/yarn.lock') }}
-          restore-keys: |
-            ${{ runner.os }}-yarn-
-
       - name: Install dependencies
-        run: yarn install --frozen-lockfile --prefer-offline && yarn add broken-link-checker
+        run: npm ci && npm install broken-link-checker
 
       - name: Run Hugo
         run: hugo server -e production --minify -b http://127.0.0.1:1313/ & sleep 5
