@@ -6,15 +6,15 @@
   "license": "CC-BY-SA-4.0",
   "type": "module",
   "dependencies": {
-    "@fontsource/kumbh-sans": "5.2.7",
-    "@fontsource/lato": "5.2.7",
-    "bootstrap": "5.3.8",
+    "@fontsource/kumbh-sans": "5.3.1",
+    "@fontsource/lato": "5.3.1",
+    "@types/node-fetch": "2.6.13",
+    "bootstrap": "5.3.9",
     "fork-awesome": "1.2.0",
     "node-fetch": "3.3.2",
     "ts-node": "10.9.2",
-    "typescript": "6.0.3",
-    "yaml": "2.8.3",
-    "@types/node-fetch": "2.6.13"
+    "typescript": "7.1.2",
+    "yaml": "2.9.1"
   },
   "scripts": {
     "prepare": "bash utils/copy-fonts.sh && node --experimental-specifier-resolution=node --loader ts-node/esm utils/github-releases.ts",
