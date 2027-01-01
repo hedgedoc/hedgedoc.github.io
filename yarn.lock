@@ -9,15 +9,15 @@
   dependencies:
     "@jridgewell/trace-mapping" "0.3.9"
 
-"@fontsource/kumbh-sans@5.2.7":
-  version "5.2.7"
-  resolved "https://registry.yarnpkg.com/@fontsource/kumbh-sans/-/kumbh-sans-5.2.7.tgz#a8ed275e36049c9a727d009a7e56765568c30090"
-  integrity sha512-/TMLmcXyjT12P5b4O4LmI6mFC6yhYmFiRajuwPguxBcCj2eN7d1CZe04fDvFQph/8KT4EhD46Cq+PdkdeeaJ2A==
+"@fontsource/kumbh-sans@6.0.1":
+  version "6.0.1"
+  resolved "https://registry.yarnpkg.com/@fontsource/kumbh-sans/-/kumbh-sans-6.0.1.tgz#d896d2960d0ffd60deefa2154a08c34a7b9d8378"
+  integrity sha512-IWuovZM+oMu1WoqcVPZLh7kcYJcMxsgN4YQZPKx+AtczFrxENFG626MtjjPv8U/7rOnTY/AT0dbB5/NRHd+3GQ==
 
-"@fontsource/lato@5.2.7":
-  version "5.2.7"
-  resolved "https://registry.yarnpkg.com/@fontsource/lato/-/lato-5.2.7.tgz#665b6076908b85abc26a9db5d0f34451bdb6a2d6"
-  integrity sha512-k5mum1ADbDW5cTw1Ett1eQVWeoZ6gq0ct6SFBibEhB4LRxhniChJZTBgd6ph5yBxLkN1fcnsnmicBNA4S/3nbw==
+"@fontsource/lato@6.0.3":
+  version "6.0.3"
+  resolved "https://registry.yarnpkg.com/@fontsource/lato/-/lato-6.0.3.tgz#787344c9e05d280464af64e57a514faf4b51e253"
+  integrity sha512-qnMkSf65HSdPlj76Zq+ldnmXFg2M0CdTnjSTjZbw2r+kGypNbTPurdBRzwdR3ipUfRg3xg5GhO2Ii9HC4aeuZw==
 
 "@jridgewell/resolve-uri@^3.0.3":
   version "3.1.2"
